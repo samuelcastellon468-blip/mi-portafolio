@@ -1,0 +1,52 @@
+/* Variables de color del sitio */
+:root {
+    --primario: #0A2A66;
+    --secundario: #426FFF;
+    --acento: #F5B400;
+    --fondo: #F6F8FC;
+    --texto: #1E2433;
+}
+
+/* Estilos generales del documento */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--texto);
+    background-color: var(--fondo);
+}
+
+/* Encabezados */
+h1, h2, h3 {
+    color: var(--primario);
+}
+
+h1 {
+    font-weight: 700;
+}
+
+h2, h3 {
+    font-weight: 600;
+}
+
+/* Párrafos */
+p {
+    color: var(--texto);
+}
+
+/* Enlaces y estado hover */
+a {
+    color: var(--secundario);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--acento);
+    text-decoration: underline;
+}
+
+/* Clase para resaltar una frase importante */
+.destacado {
+    color: var(--primario);
+    font-weight: 700;
+}
