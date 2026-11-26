@@ -50,3 +50,61 @@ a:hover {
     color: var(--primario);
     font-weight: 700;
 }
+/* Reinicio básico y modelo de caja */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Contenedor principal centrado */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Tarjetas para secciones o bloques */
+.tarjeta {
+    background-color: #FFFFFF;
+    padding: 1.5rem;
+    border: 1px solid #D8E2F5;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+/* Espaciado en rem entre títulos y párrafos */
+h1, h2, h3 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+/* Botones en enlaces destacados */
+.boton {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--secundario);
+    color: #FFFFFF;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.boton:hover {
+    background-color: var(--primario);
+    color: #FFFFFF;
+    text-decoration: none;
+}
+

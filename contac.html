@@ -5,13 +5,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- Fuente de Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
-<!-- Hoja de estilos externa -->
-<link rel="stylesheet" href="css/estilos.css">
-  <title>Document</title>
+  <!-- Hoja de estilos externa -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <title>Formulario | Samuel Castellon</title>
 </head>
 
 <body>
@@ -20,40 +20,47 @@
     <nav>
       <!-- Menu Principal -->
       <ul>
-        <li><a href="Index.html">Inicio</a></li>
+        <li><a href="index.html">Inicio</a></li>
         <li><a href="proyectos.html">Proyectos</a></li>
-        <li><a href="media/vídeo_reflexion.mp4">Historia</a></li>
+        <li><a href="media/video_reflexion.mp4">Historia</a></li>
         <li><a href="media/historia_lapiz.mp3">Podcast</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <form action="/procesar" method="get">
-      <fieldset>
-        <legend>formulario de contacto </legend>
-        <label for="nombre">nombre:</label>
-        <input type="text" id="nombre" placeholder="Escriba su nombre comppleto" maxlength="40" required>
+    <div class="contenedor">
+      <section class="tarjeta">
+        <form action="/procesar" method="get">
+          <fieldset>
+            <legend>formulario de contacto</legend>
+            <label for="nombre">nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escriba su nombre comppleto" maxlength="40" required>
 
-        <label for="correo">correo electronico</label>
-        <input type="mail" id="correo" name="correo" placeholder="correo @" required>
-        <label for="asunto">Asunto</label>
-        <select id="asunto" name="asunto">
-          <option value="empleo">Oferta de empleo</option>
-          <option value="proyecto">Propuesta de proyecto</option>
-          <option value="otro">Otro</option>
-        </select>
+            <label for="correo">correo electronico</label>
+            <input type="email" id="correo" name="correo" placeholder="correo @" required>
 
-        <label for="mensaje">Mensaje</label>
-        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            <label for="asunto">Asunto</label>
+            <select id="asunto" name="asunto">
+              <option value="empleo">Oferta de empleo</option>
+              <option value="proyecto">Propuesta de proyecto</option>
+              <option value="otro">Otro</option>
+            </select>
 
-      </fieldset>
-    </form>
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
 
+            <button type="submit" class="boton">Guardar</button>
+            <button type="reset" class="boton">Limpiar</button>
+          </fieldset>
+        </form>
+      </section>
+    </div>
+  </main>
 
-    <footer>
-      <p>&copy; 2026 Samuel Castellon. Todos los derechos reservados San Juan Opico.</p>
-    </footer>
+  <footer>
+    <p>&copy; 2026 Samuel Castellon. Todos los derechos reservados San Juan Opico.</p>
+  </footer>
 </body>
 
 </html>

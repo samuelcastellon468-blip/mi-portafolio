@@ -4,15 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Fuente de Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
-<!-- Hoja de estilos externa -->
-<link rel="stylesheet" href="css/estilos.css">
-    <title>Samuel Castellon | Portafolio </title>
+    <!-- Fuente de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Samuel Castellon | Portafolio</title>
 </head>
 
 <body>
@@ -21,7 +21,7 @@
         <h1>Samuel Castellon</h1>
         <nav> <!-- Menu Principal -->
             <ul>
-                <li><a href="Index.html">Inicio</a></li>
+                <li><a href="index.html">Inicio</a></li>
                 <li><a href="proyectos.html">Proyectos</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
@@ -29,45 +29,50 @@
     </header>
 
     <main>
-        <section>
-            <h2>Bienvenido a mi portafolio</h2>
-            <p>Mi nombre es Samuel Castellon, Soy un desarrollador web apasionado.</p>
-            <figure>
-                <img src="image/Castellon.png"
-                alt="Foto de Samuel Castellon" width="200" height="200" loading="lazy">
-                <figcaption>Samuel Castellon, Desarrollador Web  Junior </figcaption>
-            </figure>
-        </section>
-        <!-- Datos Personales   -->
-        <section id="metas">
-            <h2>metas</h2>
+        <div class="contenedor">
+            <section id="sobre-mi" class="tarjeta">
+                <h2>Bienvenido a mi portafolio</h2>
+                <p class="destacado">Mi nombre es Samuel Castellon, Soy un desarrollador web apasionado.</p>
+                <figure>
+                    <img src="image/Castellon.png" alt="Foto de Samuel Castellon" width="200" height="200" loading="lazy">
+                    <figcaption>Samuel Castellon, Desarrollador Web Junior</figcaption>
+                </figure>
+                <a href="proyectos.html" class="boton">Ver proyectos</a>
+                <a href="contacto.html" class="boton">Contáctame</a>
+            </section>
 
-            <article>
-                <h3>Meta 1: Dominar las bases web</h3>
-                <p>Convertirme en un <em>Desarrollador</em> Web <strong>Full</strong> stack</p>
-            </article>
+            <!-- Datos Personales -->
+            <section id="metas" class="tarjeta">
+                <h2>metas</h2>
 
-            <article>
-                <h3>Meta 2: Aprender nuevas tecnologías</h3>
-                <p>Aprender nuevas tecnologías como React, Node.js y bases de datos</p>
-            </article>
-        </section>
+                <article>
+                    <h3>Meta 1: Dominar las bases web</h3>
+                    <p>Convertirme en un <em>Desarrollador</em> Web <strong>Full</strong> stack</p>
+                </article>
 
-        <section id="habilidades">
-            <h2>habilidades</h2>
-            <p>Aprender habilidades como HTML, CSS, JavaScript ,React</p>
-            <ul>
-                <li>Control de versiones (Git y GitHub)</li>
-                <li>Estructura web con HTML Semántico</li>
-                <li>Redacción técnica y documentación en Markdown</li>
-                <li>Resolución de problemas y lógica de programación</li>
-                <li>Trabajo en equipo y adaptabilidad profesional</li>
-            </ul>
-        </section>
+                <article>
+                    <h3>Meta 2: Aprender nuevas tecnologías</h3>
+                    <p>Aprender nuevas tecnologías como React, Node.js y bases de datos</p>
+                </article>
+            </section>
+
+            <section id="habilidades" class="tarjeta">
+                <h2>habilidades</h2>
+                <p>Aprender habilidades como HTML, CSS, JavaScript ,React</p>
+                <ul>
+                    <li>Control de versiones (Git y GitHub)</li>
+                    <li>Estructura web con HTML Semántico</li>
+                    <li>Redacción técnica y documentación en Markdown</li>
+                    <li>Resolución de problemas y lógica de programación</li>
+                    <li>Trabajo en equipo y adaptabilidad profesional</li>
+                </ul>
+            </section>
+        </div>
     </main>
 
     <footer>
         <p>&copy; 2026 Samuel Castellon. Todos los derechos reservados San Juan Opico.</p>
     </footer>
 </body>
+
 </html>
